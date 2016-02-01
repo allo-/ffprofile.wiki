@@ -10,8 +10,8 @@ Lists of related settings:
 - https://github.com/webcore-it/firefox-profile
 
 Groups:
-- [Website Tracking](Website_Tracking)
-- [Firefox Tracking](Firefox_Tracking)
+- [Website Tracking](Website_Tracking) (Beacons, Pings, different techniques used for evercookie, ...)
+- [Firefox Tracking](Firefox_Tracking) (Healthreport, Addon Metadata)
 - [Security Settings](Security_Settings) (TLS-Features, WebGL, etc.)
 - [Privacy Settings](Privacy_Settings) (Referer, etc.)
 - [Unwanted Features (optional)](Unwanted_Features_Optional) (Pocket, Geo-Location, ...)
