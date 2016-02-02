@@ -1,18 +1,18 @@
 Lists of settings and tweaks:
-- https://github.com/jamielinux/securemymozilla many!, also for **TB**
+- https://github.com/jamielinux/securemymozilla many!, also for **Thunderbird**
 - https://github.com/Narga/user.js/blob/master/user.js many!, with **docu**
-- https://github.com/slosd/guiconfig many!, with **GUI** add-on/extension
+- https://github.com/slosd/guiconfig many!, with **GUI**
 - https://github.com/pyllyukko/user.js many!, with **docu**
-- https://github.com/allo-/firefox-profilemaker many!, with **service**, by issue opener @allo-
-- https://github.com/schomery/privacy-settings many!, with **GUI** add-on/extension
+- https://github.com/allo-/firefox-profilemaker many!, with **GUI**, by issue opener @allo-
+- https://github.com/schomery/privacy-settings many!, with **GUI**
 - https://github.com/dfkt/firefox-tweaks many!, with **docu**
-- https://github.com/TheCreeper/PrivacyFox with **GUI** add-on/extension
+- https://github.com/TheCreeper/PrivacyFox with **GUI**
 - https://github.com/gunnersson/my_Mozilla_about-config_settings by issue opener @gunnersson
-- https://github.com/privacytoolsIO/privacytools.io https://www.privacytools.io/#webrtc
-- https://github.com/privacytoolsIO/privacytools.io https://www.privacytools.io/#about_config
-- https://gist.github.com/haasn/69e19fc2fe0e25f3cff5
+- https://github.com/privacytoolsIO/privacytools.io https://www.privacytools.io/#webrtc mostly covered elsewhere
+- https://github.com/privacytoolsIO/privacytools.io https://www.privacytools.io/#about_config mostly covered elsewhere
+- https://gist.github.com/haasn/69e19fc2fe0e25f3cff5 mostly covered elsewhere
 - https://github.com/webcore-it/firefox-profile mostly covered elsewhere
-- https://github.com/phette23/firefox-settings rather specific settings
+- https://github.com/phette23/firefox-settings rather specific settings, not needed yet
 - https://github.com/j127/Better-Firefox mostly covered elsewhere
 
 Mozilla lists and docu:
@@ -22,9 +22,9 @@ Mozilla lists and docu:
 - http://kb.mozillazine.org/Category:Configuration general info
 
 Testing facilities:
-- https://www.ssllabs.com/ssltest/viewMyClient.html mostly SSL/TLS capabilities
+- https://www.ssllabs.com/ssltest/viewMyClient.html mostly SSL/TLS and other network capabilities
 - https://www.howsmyssl.com/ mostly SSL/TLS capabilities
-- https://cc.dcsec.uni-hannover.de/ mostly SSL/TLS capabilities
+- https://cc.dcsec.uni-hannover.de/ mostly cipher suites capabilities
 - http://browserspy.dk/browser.php main browser info
 - http://browserspy.dk/headers.php main headers
 - http://browserspy.dk/ much other stuff
