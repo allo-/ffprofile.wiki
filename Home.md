@@ -1,13 +1,22 @@
-Lists of related settings:
+Lists of settings and tweaks:
+- https://github.com/pyllyukko/user.js
+- https://github.com/allo-/firefox-profilemaker
+- https://github.com/schomery/privacy-settings
+- https://github.com/dfkt/firefox-tweaks
+- https://github.com/TheCreeper/PrivacyFox
+- https://github.com/privacytoolsIO/privacytools.io https://www.privacytools.io/#webrtc
+- https://github.com/privacytoolsIO/privacytools.io https://www.privacytools.io/#about_config
+- https://gist.github.com/haasn/69e19fc2fe0e25f3cff5
+- https://github.com/webcore-it/firefox-profile
+- https://github.com/gunnersson/my_Mozilla_about-config_settings
+- https://github.com/phette23/firefox-settings
+- https://github.com/j127/Better-Firefox
 
-- https://github.com/haasn -> https://gist.github.com/haasn/69e19fc2fe0e25f3cff5
-- https://github.com/gunnersson -> https://github.com/gunnersson/my_Mozilla_about-config_settings
-- https://github.com/schomery -> https://github.com/schomery/privacy-settings
-- https://github.com/j127 -> https://github.com/j127/Better-Firefox
-- https://github.com/phette23 -> https://github.com/phette23/firefox-settings
-- https://github.com/dfkt -> https://github.com/dfkt/firefox-tweaks
-- https://github.com/TheCreeper -> https://github.com/TheCreeper/PrivacyFox
-- https://github.com/webcore-it -> https://github.com/webcore-it/firefox-profile
+Mozilla lists and docu:
+- http://kb.mozillazine.org/Category:Security_and_privacy-related_preferences
+- http://kb.mozillazine.org/Category:Preferences
+- http://kb.mozillazine.org/About:config_entries
+- http://kb.mozillazine.org/Category:Configuration
 
 Groups:
 - [Website Tracking](Website_Tracking) (Beacons, Pings, different techniques used for evercookie, ...)
@@ -40,5 +49,3 @@ Some TODO (no order of priority yet):
 - look for duplicates (I mean not just settings, also project work)
 - try to make order of priority (project work)
 - er, just got this idea at last: is it really worth everything to make it that big? ... more people using Chrome, less people using Firefox (even some former fans "hating" Firefox now) - I still like Firefox for OpenSourceSoftware, community project, highly adjustable and extensible - but other people? (doing the work: PRO Mozilla provides that many settings, CON there's just few info/docu available, not easy...)
-
-
