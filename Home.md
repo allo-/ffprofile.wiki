@@ -18,6 +18,14 @@ Mozilla lists and docu:
 - http://kb.mozillazine.org/About:config_entries
 - http://kb.mozillazine.org/Category:Configuration
 
+Testing facilities:
+- https://www.ssllabs.com/ssltest/viewMyClient.html
+- https://www.howsmyssl.com/
+- https://cc.dcsec.uni-hannover.de/
+- http://browserspy.dk/browser.php
+- http://browserspy.dk/headers.php
+- https://panopticlick.eff.org/
+
 Groups:
 - [Website Tracking](Website_Tracking) (Beacons, Pings, different techniques used for evercookie, ...)
 - [Firefox Tracking](Firefox_Tracking) (Healthreport, Addon Metadata)
