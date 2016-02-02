@@ -39,6 +39,6 @@ Some TODO (no order of priority yet):
 - feature request: some easy way to import and export settings
 - look for duplicates (I mean not just settings, also project work)
 - try to make order of priority (project work)
-- er, just got this idea at last: is it worth everything? ... more people using Chrome, less people using Firefox (even some former fans "hating" Firefox now) - I still like Firefox for OpenSourceSoftware, community project, highly adjustable and extensible - but other people? (doing the work: PRO Mozilla provides that many settings, CON there's just few info/docu available, not easy...)
+- er, just got this idea at last: is it really worth everything to make it that big? ... more people using Chrome, less people using Firefox (even some former fans "hating" Firefox now) - I still like Firefox for OpenSourceSoftware, community project, highly adjustable and extensible - but other people? (doing the work: PRO Mozilla provides that many settings, CON there's just few info/docu available, not easy...)
 
 
