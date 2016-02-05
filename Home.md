@@ -55,7 +55,7 @@ Some TODO (no order of priority yet):
 - is it needed to test every case?
 - how to test/what to test?
 - ask the guys mentioned above if willing to help or share
-- if [Firefox Profilemaker](https://ffprofile.com/) becomes a Firefox add-on: I have seen some useful add-ons before. Haven't saved them, what a pitty. Do research.
+- if [Firefox Profilemaker](https://ffprofile.com/) becomes a **[Firefox add-on](addon)**: I have seen some useful add-ons before. Haven't saved them, what a pitty. Do research.
 - if [Firefox Profilemaker](https://ffprofile.com/) stays a service website: what if there is much more access than before? willing to share and announce?
 - feature request: some easy way to import and export settings
 - look for duplicates (I mean not just settings, also project work)
