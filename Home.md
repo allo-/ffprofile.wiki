@@ -61,3 +61,6 @@ Some TODO (no order of priority yet):
 - look for duplicates (I mean not just settings, also project work)
 - try to make order of priority (project work)
 - er, just got this idea at last: is it really worth everything to make it that big? ... more people using Chrome, less people using Firefox (even some former fans "hating" Firefox now) - I still like Firefox for OpenSourceSoftware, community project, highly adjustable and extensible - but other people? (doing the work: PRO Mozilla provides that many settings, CON there's just few info/docu available, not easy...)
+
+Look into:
+- Meta Referer: https://bugzilla.mozilla.org/show_bug.cgi?id=704320 is it already fine or can we even improve with this? How does it affect the referer settings?
