@@ -21,8 +21,8 @@ Please note:
 - haven't restricted every phoning home to Mozilla, but it's covered at @allo-  
 - haven't touched fonts settings yet, need reasonable compromise comfort<>footprint  
 - haven't touched WebGL settings yet, need reasonable compromise comfort<>footprint  
-- haven't touched most network speedups, too much stuff, too much research needed, up to user if he/she wants  
-- still have to get and add the appropriate docu, 2. , 4. , 7. from above are of help  
+- haven't touched most network speedups, too much stuff and, too much research needed, up to user if he/she wants  
+- haven't listed some entries I don't use, but are covered at @allo-
 
 ## My @gunnersson Firefox settings
 ```
