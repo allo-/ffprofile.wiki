@@ -163,5 +163,8 @@ user_pref("security.tls.unrestricted_rc4_fallback", false);
 - [Unwanted Features (optional)](Unwanted_Features_Optional) (Pocket, Geo-Location, ...)
 - [Unwanted Features (obstrusive)](Unwanted_Features_Obstrusive) (Phishing Protection, etc.)
 
+## Notes:
+- if [Firefox Profilemaker](https://ffprofile.com/) becomes a [Firefox add-on](addon): I have seen some useful add-ons before. Do research.
+
 ## Look into:
 - Meta Referer: https://bugzilla.mozilla.org/show_bug.cgi?id=704320 is it already fine or can we even improve with this? How does it affect the referer settings?
