@@ -1,5 +1,5 @@
 Lists of settings and tweaks:
-1. https://github.com/jamielinux/securemymozilla many!, also for **Thunderbird**
+1. https://github.com/jamielinux/securemymozilla many!, also for **Thunderbird**  
 2. https://github.com/Narga/user.js/blob/master/user.js many!, with **docu**
 3. https://github.com/slosd/guiconfig many!, with **GUI**
 4. https://github.com/pyllyukko/user.js many!, with **docu**
