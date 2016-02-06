@@ -22,9 +22,10 @@ Please note:
 - haven't touched fonts settings, need reasonable compromise comfort<>footprint  
 - haen't touched WebGL settings, need reasonable compromise comfort<>footprint  
 - haven't touched most network speedups, too much stuff..., too much research needed  
-- still have to get and add the appropriate docu, 2. 4. 7. from above are of help  
+- still have to get and add the appropriate docu, 2. , 4. , 7. from above are of help  
 
 ## My @gunnersson Firefox settings
+```
 user_pref("beacon.enabled", false);
 user_pref("browser.fixup.alternate.enabled", false);
 user_pref("browser.newtab.preload", false);
@@ -85,8 +86,10 @@ user_pref("security.tls.unrestricted_rc4_fallback", false);
 user_pref("social.remote-install.enabled", false);
 user_pref("social.share.activationPanelEnabled", false);
 user_pref("social.toast-notifications.enabled", false);
+```
 
 ## My @gunnersson Thunderbird settings
+```
 user_pref("beacon.enabled", false);
 user_pref("browser.fixup.alternate.enabled", false);
 user_pref("browser.search.geoip.url", "");
@@ -135,6 +138,7 @@ user_pref("security.ssl3.rsa_des_ede3_sha", false);
 user_pref("security.ssl3.rsa_rc4_128_md5", false);
 user_pref("security.ssl3.rsa_rc4_128_sha", false);
 user_pref("security.tls.unrestricted_rc4_fallback", false);
+```
 
 ## Mozilla lists and docu:
 - http://kb.mozillazine.org/Category:Preferences URL tells by name
