@@ -19,9 +19,9 @@
 Me @gunnersson took 1. - 9. from above and tried to merge them.  
 Please note:
 - haven't restricted every phoning home to Mozilla, but it's covered at @allo-  
-- haven't touched fonts settings, need reasonable compromise comfort<>footprint  
-- haen't touched WebGL settings, need reasonable compromise comfort<>footprint  
-- haven't touched most network speedups, too much stuff..., too much research needed  
+- haven't touched fonts settings yet, need reasonable compromise comfort<>footprint  
+- haven't touched WebGL settings yet, need reasonable compromise comfort<>footprint  
+- haven't touched most network speedups, too much stuff, too much research needed, up to user if he/she wants  
 - still have to get and add the appropriate docu, 2. , 4. , 7. from above are of help  
 
 ## My @gunnersson Firefox settings
