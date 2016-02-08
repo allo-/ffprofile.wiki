@@ -24,8 +24,8 @@ Please note:
 - haven't touched most network speedups, too much stuff and too much research needed, up to user if he/she wants  
 - haven't listed some entries I don't use, but are covered at @allo-
 
-- https://github.com/gunnersson/my_Mozilla_settings/tree/master/Firefox
-- https://github.com/gunnersson/my_Mozilla_settings/tree/master/Thunderbird
+https://github.com/gunnersson/my_Mozilla_settings/tree/master/Firefox  
+https://github.com/gunnersson/my_Mozilla_settings/tree/master/Thunderbird
 
 ## Mozilla lists and docu:
 - http://kb.mozillazine.org/Category:Preferences URL tells by name
