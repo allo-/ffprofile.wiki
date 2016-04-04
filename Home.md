@@ -1,3 +1,16 @@
+## On using this Wiki
+Linked lists below are fine, but it's hard to read them all and to filter for relevant stuff. If you wrote some of the lists or saw something interesting in it, please add it as issue and not in the wiki. If possible with some link to more information and some short description what it does (and maybe why this is relevant).
+
+To collect and discuss settings, try adding them to the groups in the next section. We can then try to cleanup what's needed and extract them into commits issues.
+
+## Groups:
+- [Website Tracking](Website_Tracking) (Beacons, Pings, different techniques used for evercookie, ...)
+- [Firefox Tracking](Firefox_Tracking) (Healthreport, Addon Metadata)
+- [Security Settings](Security_Settings) (TLS-Features, WebGL, etc.)
+- [Privacy Settings](Privacy_Settings) (Referer, etc.)
+- [Unwanted Features (optional)](Unwanted_Features_Optional) (Pocket, Geo-Location, ...)
+- [Unwanted Features (obstrusive)](Unwanted_Features_Obstrusive) (Phishing Protection, etc.)
+
 ## Lists of settings and tweaks:
 1. https://github.com/jamielinux/securemymozilla also for **Thunderbird**  
 2. https://github.com/Narga/user.js with **docu**  
@@ -30,16 +43,9 @@ https://github.com/gunnersson/my_Mozilla_settings/tree/master/Thunderbird
 ## Testing facilities:
 - please refer to https://github.com/gunnersson/my_Mozilla_settings/blob/master/FYI.md
 
-## Groups:
-- [Website Tracking](Website_Tracking) (Beacons, Pings, different techniques used for evercookie, ...)
-- [Firefox Tracking](Firefox_Tracking) (Healthreport, Addon Metadata)
-- [Security Settings](Security_Settings) (TLS-Features, WebGL, etc.)
-- [Privacy Settings](Privacy_Settings) (Referer, etc.)
-- [Unwanted Features (optional)](Unwanted_Features_Optional) (Pocket, Geo-Location, ...)
-- [Unwanted Features (obstrusive)](Unwanted_Features_Obstrusive) (Phishing Protection, etc.)
-
 ## Notes:
 - if [Firefox Profilemaker](https://ffprofile.com/) becomes a [Firefox add-on](addon): I have seen some useful add-ons before. Do research.
 
 ## Look into:
 - Meta Referer: https://bugzilla.mozilla.org/show_bug.cgi?id=704320 is it already fine or can we even improve with this? How does it affect the referer settings?
+Seems fine. TODO: Remove this section here later or add it as issue, if it's not already fine.
