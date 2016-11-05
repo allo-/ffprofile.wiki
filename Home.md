@@ -27,6 +27,7 @@ To collect and discuss settings, try adding them to the groups in the next secti
 13. ( https://github.com/webcore-it/firefox-profile mostly covered elsewhere )  
 14. ( https://github.com/phette23/firefox-settings rather specific settings, not needed yet )  
 15. ( https://github.com/j127/Better-Firefox mostly covered elsewhere )  
+16. ( https://privacy-handbuch.de/handbuch_21u.htm )
 
 ## My @gunnersson Mozilla settings
 Me @gunnersson took 1. - 9. from above and tried to merge them.  
