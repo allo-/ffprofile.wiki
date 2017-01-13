@@ -29,6 +29,7 @@ To collect and discuss settings, try adding them to the groups in the next secti
 15. ( https://github.com/j127/Better-Firefox mostly covered elsewhere )  
 16. ( https://privacy-handbuch.de/handbuch_21u.htm )
 17. ( http://configfox.sourceforge.net/ addon with about:config settings )
+18. https://support.mozilla.org/en-US/kb/how-stop-firefox-making-automatic-connections (check how much of it is already covered)
 
 ## My @gunnersson Mozilla settings
 Me @gunnersson took 1. - 9. from above and tried to merge them.  
