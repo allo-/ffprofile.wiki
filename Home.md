@@ -4,7 +4,7 @@ Linked lists below are fine, but it's hard to read them all and to filter for re
 To collect and discuss settings, try adding them to the groups in the next section. We can then try to cleanup what's needed and extract them into commits issues.
 
 ## Contributing
-- [Contribute settings](Contribute_Settings)
+- [Contribute settings](Contribute Settings)
 - Help with the Website design
 - Help to improve the text and instructions
 - Help translating the website
