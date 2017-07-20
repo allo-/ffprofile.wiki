@@ -10,10 +10,12 @@ A helpful issue may look like this:
     Disable DOM storage
     
     Add an option to disable DOM storage, as it can be used to track users with some kind of "supercookies".
+    See https://webdevwonders.com/dom-storage-super-cookie/ for more details.
     
     Setting: dom.storage.enabled: false
     Title: Disable DOM storage
-    Description: Disables DOM storage, which enables so called "supercookies". Some modern sites will not fully not work (i.e. missing "save" functions).
+    Description: Disables DOM storage, which enables so called "supercookies".
+    Some modern sites will not fully not work (i.e. missing "save" functions).
 
 The issue describes what the setting does, why it should be disabled and contains a suggestion for the texts needed on the website. This makes it easy to implement it.
 It can be very helpful to add a link, which explains the problems with the setting if it is not obvious.
