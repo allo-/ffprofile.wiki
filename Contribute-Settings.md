@@ -9,7 +9,8 @@ A helpful issue may look like this:
 
     Disable DOM storage
     
-    Add an option to disable DOM storage, as it can be used to track users with some kind of "supercookies".
+    Add an option to disable DOM storage, as it can be used to track users with
+    some kind of "supercookies".
     See https://webdevwonders.com/dom-storage-super-cookie/ for more details.
     
     Setting: dom.storage.enabled: false
