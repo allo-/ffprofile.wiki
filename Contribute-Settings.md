@@ -23,3 +23,16 @@ It can be very helpful to add a link, which explains the problems with the setti
 
 ## Experts: Send us a pull request
 Have a look at the files in the [settings folder](https://github.com/allo-/firefox-profilemaker/tree/master/settings) and send us a pull request with the new setting (and possibly a short description why it should be added)
+
+**Note:** the values in the ``config`` section and the addons will be added when the checkmark is set. Even for "Disable something" options, the ``initial`` line just defines the checkmark on the website, not the boolean value of the setting.
+
+    {
+        ...
+        "initial": true,
+        "type": "boolean",
+        "config": {
+            "some.settings.key": false
+        } 
+    }
+
+will result in ``user_pref("some.settings.key", false);``, if the checkmark is not removed by the user.
