@@ -37,6 +37,7 @@ To collect and discuss settings, try adding them to the groups in the next secti
 17. ( http://configfox.sourceforge.net/ addon with about:config settings )
 18. https://support.mozilla.org/en-US/kb/how-stop-firefox-making-automatic-connections (check how much of it is already covered)
 19. https://github.com/Hunter-Github/awesome-firefox
+20. https://github.com/Luis-Hebendanz/nix-configs/blob/master/overlays/firefox-with-config.nix
 
 ## My @gunnersson Mozilla settings
 Me @gunnersson took 1. - 9. from above and tried to merge them.  
