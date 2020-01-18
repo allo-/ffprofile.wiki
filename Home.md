@@ -51,9 +51,6 @@ Please note:
 https://github.com/gunnersson/my_Mozilla_settings/tree/master/Firefox  
 https://github.com/gunnersson/my_Mozilla_settings/tree/master/Thunderbird
 
-## Testing facilities:
-- please refer to https://github.com/gunnersson/my_Mozilla_settings/blob/master/FYI.md
-
 ## Notes:
 - if [Firefox Profilemaker](https://ffprofile.com/) becomes a [Firefox add-on](addon): I have seen some useful add-ons before. Do research.
 
